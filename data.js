@@ -17,7 +17,7 @@ const SITE = {
 
 const METRICS = [
   { value: 20, suffix: "M+", label: "emails delivered / month", note: "Myntra CRM programs" },
-  { value: 2.35, suffix: "x", decimals: 2, label: "peak campaign ROI", note: "lifecycle optimisation" },
+  { value: 2.31, suffix: "x", decimals: 2, label: "peak campaign ROI", note: "lifecycle optimisation" },
   { value: 100, suffix: "+", label: "canvases audited & governed", note: "IG Group, APAC" },
   { value: 5, suffix: "+", label: "years in CRM & martech", note: "fintech · e-commerce" },
 ];
