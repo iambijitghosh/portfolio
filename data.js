@@ -11,7 +11,7 @@ const SITE = {
     "I design, build and govern lifecycle programs on Braze and Salesforce Marketing Cloud — onboarding, KYC, first-deposit and retention journeys for fintech and e-commerce at 20M+ monthly touchpoints.",
   location: "Kolkata, India · Open to remote (global)",
   email: "iambijitghosh@gmail.com",
-  linkedin: "https://www.linkedin.com/in/bijit-ghosh-69047a258",
+  linkedin: "https://www.linkedin.com/in/iambijitghosh",
   github: "https://github.com/iambijitghosh",
 };
 
